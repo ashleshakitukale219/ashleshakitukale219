@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi there 👋 I'm Ashlesha Kitukale
 
-<!--
-**ashleshakitukale219/ashleshakitukale219** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 I'm currently learning Programming and Web Development.
+- 💻 Interested in Software Development.
+- 🚀 Learning new technologies and building projects.
+- 🎯 My goal is to become a skilled Software Developer.
+
+🛠️ Skills
+
+- HTML
+- CSS
+- JavaScript
+- C Programming
+- Git & GitHub
+
+📚 Currently Learning
+
+- Web Development
+- Data Structures
+- Software Development
+
+🌟 My Goal
+
+To improve my coding skills and build useful real-world projects.
+
+🤝 Connect With Me
+
+- GitHub: @ashleshakitukale219
+
+Thanks for visiting my profile! 😊
